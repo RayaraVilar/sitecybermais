@@ -106,7 +106,7 @@ require_once("globals.php");
             </div>
 
             <div class="golpes">
-                <div class="golpe_estilizacao">
+                <div class="golpe_estilizacao" data-anime="right">
                     <div class="img_1">
                         <img class="image" src="images/phishing.png" alt="Phishing" data-anime="right">
                     </div>
@@ -123,7 +123,7 @@ require_once("globals.php");
                     </div>
                 </div>
 
-                <div class="golpe_estilizacao">
+                <div class="golpe_estilizacao" data-anime="left">
                     <div class="img_1">
                         <img class="image" src="images/ransoware.png" alt="Phishing">
                     </div>
@@ -138,7 +138,7 @@ require_once("globals.php");
                     </div>
                 </div>
 
-                <div class="golpe_estilizacao">
+                <div class="golpe_estilizacao" data-anime="right">
                     <div class="img_1">
                         <img class="image" src="images/engsocial.png" alt="Phishing">
                     </div>
@@ -154,7 +154,7 @@ require_once("globals.php");
                     </div>
                 </div>
 
-                <div class="golpe_estilizacao">
+                <div class="golpe_estilizacao" data-anime="left">
                     <div class="img_1">
                         <img class="image" src="images/phishing.png" alt="Phishing">
                     </div>
@@ -173,7 +173,7 @@ require_once("globals.php");
                     </div>
                 </div>
 
-                <div class="golpe_estilizacao">
+                <div class="golpe_estilizacao" data-anime="right">
                     <div class="img_1">
                         <img class="image" src="images/phishing.png" alt="Phishing">
                     </div>
@@ -190,7 +190,7 @@ require_once("globals.php");
                     </div>
                 </div>
 
-                <div class="golpe_estilizacao">
+                <div class="golpe_estilizacao" data-anime="left">
                     <div class="img_1">
                         <img class="image" src="images/phishing.png" alt="Phishing">
                     </div>
@@ -222,12 +222,12 @@ require_once("globals.php");
           <label for="tema">Tema</label>
           <div class="input-shell">
             <select id="tema" name="tema" required>
-              <option value="Phishing">Phishing</option>
-              <option value="Ransomware">Ransomware</option>
-              <option value="Engenharia Social">Engenharia Social</option>
-              <option value="Rootkits">Rootkits</option>
-              <option value="Falso suporte técnico">Falso suporte técnico</option>
-              <option value="Golpe do Pix">Golpe do Pix</option>
+              <option style="color:black" value="Phishing">Phishing</option>
+              <option style="color:black" value="Ransomware">Ransomware</option>
+              <option style="color:black" value="Engenharia Social">Engenharia Social</option>
+              <option style="color:black" value="Rootkits">Rootkits</option>
+              <option style="color:black" value="Falso suporte técnico">Falso suporte técnico</option>
+              <option style="color:black"value="Golpe do Pix">Golpe do Pix</option>
             </select>
           </div>
         </div>

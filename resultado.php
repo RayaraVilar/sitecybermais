@@ -166,10 +166,12 @@ unset($_SESSION['quiz']);
       </table>
 
       <div class="actions">
-        <a class="btn btn-primary" href="<?= $BASE_URL ?>quiz.php?tema=<?= urlencode($temaSess==='Geral'?'':$temaSess) ?>&dificuldade=<?= urlencode(in_array($difSess,['facil','medio','dificil'])?$difSess:'') ?>&n=<?= max(1,(int)$totalPlan) ?>&start=1">Refazer com os mesmos filtros</a>
-        <a class="btn btn-secondary" href="<?= $BASE_URL ?>quiz.php?start=1">Novo quiz aleatório</a>
-        <a class="btn btn-success" href="<?= $BASE_URL ?>estatisticas.php">Ver minhas estatísticas</a>
-      </div>
+  <a class="btn btn-primary" href="<?= $BASE_URL ?>index.php#quizz">Escolher tema e dificuldade</a>
+  <a class="btn btn-secondary" href="<?= $BASE_URL ?>quiz.php?start=1">Surpreenda-me (aleatório)</a>
+  <a class="btn btn-success" href="<?= $BASE_URL ?>estatisticas.php">Ver minhas estatísticas</a>
+</div>
+
+
     </div>
   </div>
 </body>

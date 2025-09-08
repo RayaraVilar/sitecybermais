@@ -9,6 +9,9 @@ https://templatemo.com/tm-594-nexus-flow
 // JavaScript Document
 
 // Initialize mobile menu functionality
+
+
+
         function initializeMobileMenu() {
             const mobileMenuBtn = document.getElementById('mobileMenuBtn');
             const mobileMenu = document.getElementById('mobileMenu');
