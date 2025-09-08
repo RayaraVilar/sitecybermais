@@ -1,37 +1,46 @@
 <?php
-// login.php
-session_start();
-require_once "db.php";
 
+require_once "db.php";
+require_once "globals.php"; // para usar $BASE_URL e redirecionar à home
+
+session_start();
 $erro = null;
 $success = null;
-if (isset($_GET["success"])) {
-  if ($_GET["success"] == 1) $success = "Cadastro realizado! Faça login para continuar.";
-  if ($_GET["success"] == 2) $success = "Senha redefinida com sucesso! Faça login novamente.";
-}
+/* ... seus avisos ... */
 
 if ($_SERVER["REQUEST_METHOD"] === "POST") {
+  // opcional: validar o type se usar o hidden
+  // if (($_POST["type"] ?? "") !== "login") { http_response_code(400); exit; }
+
   $email = trim($_POST["email"] ?? "");
   $senha = $_POST["password"] ?? "";
 
   if ($email === "" || $senha === "") {
     $erro = "Informe email e senha.";
   } else {
-    $stmt = $conn->prepare("SELECT id, email, password_hash FROM users WHERE email = :email LIMIT 1");
+    // traga também o nome
+    $stmt = $conn->prepare("SELECT id, name, email, password_hash FROM users WHERE email = :email LIMIT 1");
     $stmt->bindValue(":email", $email);
     $stmt->execute();
     $user = $stmt->fetch(PDO::FETCH_ASSOC);
 
-    if ($user && password_verify($senha, $user["password_hash"])) {
-      $_SESSION["user_id"] = $user["id"];
-      $_SESSION["email"] = $user["email"];
-      header("Location: dashboard.php");
-      exit;
-    } else {
-      $erro = "Email ou senha inválidos.";
-    }
-  }
+if ($user && password_verify($senha, $user["password_hash"])) {
+    session_regenerate_id(true);
+
+    $_SESSION['user'] = [
+  'id'    => (int)$user['id'],
+  'name'  => $user['name'] ?? null,
+  'email' => $user['email'] ?? null,
+];
+
+    header("Location: {$BASE_URL}");
+    exit;
+} else {
+    $erro = "Email ou senha inválidos.";
 }
+  }}
+
+
 ?>
 <!DOCTYPE html>
 <html lang="pt-BR">
@@ -72,6 +81,7 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
 
       
       <form action="login.php" method="POST" autocomplete="on">
+  <input type="hidden" name="type" value="login"><!-- opcional -->
         <h2>Formulário de Login</h2>
         <div class="input-group">
           <i class="fas fa-user"></i>  

@@ -459,5 +459,3 @@ https://templatemo.com/tm-594-nexus-flow
                 }, 2000);
             }
         });
-
-        

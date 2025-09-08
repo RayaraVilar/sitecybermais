@@ -8,6 +8,7 @@
 }
 
 :root {
+    --nav-h: 79px;
     --primary-grey: #e5e7eb;
     --primary-orange: #f97316;
     --primary-green: #2bff00;
@@ -28,6 +29,7 @@ body {
     color: var(--text-primary);
     line-height: 1.6;
     overflow-x: hidden;
+    padding-top: var(--nav-h);
 }
 
 
@@ -348,8 +350,9 @@ nav {
 .nav-container {
     max-width: 1400px;
     margin: 0 auto;
-    display: flex;
     justify-content: space-between;
+    height: var(--nav-h);
+    display: flex;
     align-items: center;
 }
 
@@ -1806,4 +1809,38 @@ a.botao-secundario:hover {
     color: #000000;
     font-weight: bold;
     border-radius: 5px;
+}
+
+/* Nome do usuário */
+.user-name {
+    color: #fff;
+    /* branco */
+    font-weight: bold;
+    margin-right: 12px;
+}
+
+/* Botão de logout vermelho */
+.botaologout {
+    background-color: #e63946;
+    /* vermelho */
+    color: #fff;
+    padding: 8px 14px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.botaologout:hover {
+    background-color: #c71f2d;
+}
+
+/* Botão login/cadastro (ciano, estilo original) */
+.cadastro {
+    background-color: var(--primary-cyan);
+    padding: 10px;
+    color: #000;
+    font-weight: bold;
+    border-radius: 5px;
+    text-decoration: none;
 }

@@ -34,27 +34,7 @@ require_once("globals.php");
     <div class="scanlines"></div>
     <div class="noise-overlay"></div>
 
-    <nav>
-        <div class="nav-container">
-            <a href="#top" class="logo">CyberMais</a>
-            <ul class="nav-links">
-                <li><a href="#virus">Tipos de golpes</a></li>
-                <li><a href="#ransoware">ransoware</a></li>
-                <li><a href="#cyber">cibersegurança</a></li>
-                <li><a href="#quizz">quizz</a></li>
-            </ul>
-            <div class="nav-bottom">
-                <a href="<?= $BASE_URL ?>login.php" class="cadastro">Login / Cadastrar</a>
-            </div>
-            <button class="mobile-menu-button" id="mobileMenuBtn">
-                <div class="hamburger">
-                    <span></span>
-                    <span></span>
-                    <span></span>
-                </div>
-            </button>
-        </div>
-    </nav>
+    <?php require_once("header.php");?>
 
     <!-- Mobile Menu -->
     <div class="mobile-menu-overlay" id="mobileMenuOverlay"></div>

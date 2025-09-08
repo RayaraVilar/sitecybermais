@@ -1,0 +1,1 @@
+<?php require_once 'globals.php'; echo $BASE_URL;

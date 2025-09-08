@@ -1,0 +1,60 @@
+.res-wrap {
+    max-width: 800px;
+    margin: 24px auto;
+    padding: 16px
+}
+
+.card {
+    background: #0b0f14aa;
+    border: 1px solid #1e2a33;
+    border-radius: 10px;
+    padding: 20px
+}
+
+.ok {
+    color: #9dffb0
+}
+
+.bad {
+    color: #ffb3b3
+}
+
+.hint {
+    color: #a9b3bd;
+    font-size: .95rem
+}
+
+.actions {
+    margin-top: 16px;
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap
+}
+
+.btn {
+    padding: 10px 14px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 700
+}
+
+.btn-primary {
+    background: var(--primary-cyan, #00e5ff);
+    color: #001016
+}
+
+.btn-secondary {
+    background: #15222e;
+    color: #a9f1ff;
+    border: 1px solid #25405a
+}
+
+.btn-success {
+    background: #14301a;
+    color: #9dffb0;
+    border: 1px solid #1f4d2a
+}
+
+.hint {
+    margin-top: 8px;
+}
