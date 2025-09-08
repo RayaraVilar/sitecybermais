@@ -29,7 +29,7 @@ body {
     color: var(--text-primary);
     line-height: 1.6;
     overflow-x: hidden;
-    padding-top: var(--nav-h);
+    margin-top: 100px;
 }
 
 
@@ -1843,4 +1843,96 @@ a.botao-secundario:hover {
     font-weight: bold;
     border-radius: 5px;
     text-decoration: none;
+}
+
+.quiz-wrap {
+    max-width: 900px;
+    margin: 100px auto;
+    padding: 16px
+}
+
+.meta {
+    color: #a9b3bd;
+    margin-bottom: 8px;
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    flex-wrap: wrap
+}
+
+.card {
+    background: #0b0f14aa;
+    border: 1px solid #1e2a33;
+    border-radius: 10px;
+    padding: 30px;
+    margin-top: 20px
+}
+
+label.opt {
+    display: block;
+    margin: 8px 0;
+    padding: 10px;
+    border: 1px solid #22303a;
+    border-radius: 6px;
+    cursor: pointer
+}
+
+.actions {
+    margin-top: 16px;
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap
+}
+
+.btn {
+    padding: 10px 14px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 700;
+    cursor: pointer
+}
+
+.btn-primary {
+    background: var(--primary-cyan, #00e5ff);
+    color: #001016;
+    border: 0;
+    padding: 10px 30px
+}
+
+.btn-danger {
+    background: #e63946;
+    color: #fff;
+    border: 0;
+    margin-top: 20px
+}
+
+.btn-danger:hover {
+    background: #da5d5dff;
+    color: #fff;
+    border: 0;
+    margin-top: 20px
+}
+
+.flash {
+    margin-bottom: 16px;
+    padding: 12px;
+    border-radius: 8px
+}
+
+.flash.ok {
+    background: #14301a;
+    border: 1px solid #1f4d2a;
+    color: #9dffb0
+}
+
+.flash.bad {
+    background: #3a1414;
+    border: 1px solid #6b1f1f;
+    color: #ffb3b3
+}
+
+.flash small {
+    display: block;
+    color: #bcc7d1;
+    margin-top: 6px
 }

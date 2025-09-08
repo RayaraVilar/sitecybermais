@@ -172,6 +172,21 @@ $q['flash'] = null;
     .flash.ok{background:#14301a;border:1px solid #1f4d2a;color:#9dffb0}
     .flash.bad{background:#3a1414;border:1px solid #6b1f1f;color:#ffb3b3}
     .flash small{display:block;color:#bcc7d1;margin-top:6px}
+    <style>
+  /* altura do header */
+  :root { --nav-h: 62px; }
+
+  /* empurra o conteúdo para baixo do header fixo */
+  body { margin-top:100px !important; }
+
+  /* garante que o header está acima e com altura */
+  nav { position: fixed; top: 0; left: 0; right: 0; z-index: 1000; }
+  .nav-container { height: var(--nav-h); display: flex; align-items: center; }
+
+  /* efeitos de fundo não atrapalham clique/empilhamento */
+  .cyber-bg, .particles, .data-streams, .orb, .grid-overlay, .scanlines, .noise-overlay {
+    position: fixed; z-index: -1; pointer-events: none;
+  }
   </style>
 </head>
 <body>

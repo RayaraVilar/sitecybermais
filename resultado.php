@@ -121,7 +121,7 @@ unset($_SESSION['quiz']);
   <?php if (file_exists('header.php')) { require 'header.php'; } ?>
 
   <div class="wrap">
-    <h1 style="color:#fff;margin-bottom:6px">Resultado do Quiz</h1>
+    <h1 style="color:#fff;margin-bottom:6px; margin-top:100px">Resultado do Quiz</h1>
     <p class="muted" style="margin-top:0">
       <?= $aborted ? 'Sessão finalizada por você.' : 'Sessão concluída.' ?>
       <?= !empty($_SESSION['user']['id'])
